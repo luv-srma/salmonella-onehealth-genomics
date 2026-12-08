@@ -1,0 +1,20 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large genomic data & intermediate outputs
+Data/
+*.fna
+*.fna.gz
+*.faa
+*.tsv
+*.csv
+*.part
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
